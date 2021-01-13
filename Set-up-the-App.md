@@ -4,6 +4,7 @@ Fork this repo, then go to Heroku and create a new App there. Connect it to GitH
 
 If your App is connected to GitHub, go to it's Settings tab, and edit the config vars:
 
+* **ADMINS** list of GitHub usernames who can act as admin (adding removing users and settings)
 * **GITHUB_CLIENT_ID**
 * **GITHUB_CLIENT_SECRET**  
 these are displayed on your GitHub Org OAuth application page
