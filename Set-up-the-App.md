@@ -4,12 +4,10 @@ Fork this repo, then go to Heroku and create a new App there. Connect it to GitH
 
 If your App is connected to GitHub, go to it's Settings tab, and edit the config vars:
 
-* **API_URL**  
-the service url that you set up in Step 2
-* **GH_OAUTH_CLIENT_ID**
-* **GH_OAUTH_CLIENT_SECRET**  
+* **GITHUB_CLIENT_ID**
+* **GITHUB_CLIENT_SECRET**  
 these are displayed on your GitHub Org OAuth application page
-* **GH_REDIRECT_URI**  
+* **GITHUB_REDIRECT_URI**  
 this should point to a path on this app, like this  
 https://__HEROKU_APP_NAME__.herokuapp.com/oauth
 
